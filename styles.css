@@ -1,0 +1,67 @@
+*{ 
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(252, 249, 249);
+    color: #3b3a3a;   
+}
+
+header{
+    background-color: rgb(6, 7, 70);
+    color: rgb(255, 255, 255); /* Corrigido: texto branco para contraste */
+    padding: 20px;
+    text-align: center;
+}
+
+nav{
+    background-color: #0b0963;
+    padding: 10px;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+}
+
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    color: rgb(248, 248, 248);
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+nav ul li a:hover{
+    text-decoration: underline;
+    color: blue;
+}
+
+main{
+    max-width: 800px;
+    margin: 15px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #ddd; /* Opcional: borda suave para destacar a caixa branca */
+}
+
+img{
+    max-width: 100%;
+    border: 2px solid black;
+    margin: 10px 0; /* Corrigido: tirei o "%" que estava errado */
+}
+
+a {
+    color: #0b0963; /* Cor dos links no texto */
+    font-weight: bold;
+}
+
+footer{
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
