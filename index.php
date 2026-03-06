@@ -31,7 +31,7 @@
     </main>
     
     <footer>
-        @ 2026 Pablo-direitos autorais reservados 
+        @ <?php echo date('Y'); ?> Pablo-direitos autorais reservados 
     </footer>
 <body>
 
